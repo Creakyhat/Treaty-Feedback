@@ -25,6 +25,11 @@ yours: they're ordinary OpenAPI YAML or JSON that any tool can read.
 Treaty is a one-off purchase from the Microsoft Store, with no subscription. It's licensed to your Microsoft account,
 so you can install it on your other Windows PCs too.
 
+## This guide
+
+**Help › User guide** opens this guide inside Treaty, at the page about whatever you're doing. It's part of the app,
+so it works offline. **View online** opens the same page in your browser.
+
 ## Something not working?
 
 1. Check **Help › What's new**: you might need an update from the Microsoft Store.
