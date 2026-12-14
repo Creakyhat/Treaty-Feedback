@@ -2,6 +2,8 @@
 
 Open **Tools › Settings**.
 
+![Settings › General, with the theme picker, compact density and recent files](images/12-settings.png)
+
 | Section | Settings |
 |---|---|
 | **General** | **Theme** (Match Windows, Light or Dark), **Compact density**, and how many **Recent files and folders** to keep (**Clear** empties the list) |
