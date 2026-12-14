@@ -14,7 +14,7 @@ Open **Tools › Settings**.
 
 ## Free trial and buying Treaty
 
-Treaty comes with a **15-day free trial** with every feature. While you're trying it:
+Treaty comes with a **30-day free trial** with every feature. While you're trying it:
 
 * The **Home** screen shows how many days are left, with a button to buy.
 * **Settings › About › Licence** shows the same, with **Check again** if you've just bought it.
