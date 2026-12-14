@@ -22,6 +22,8 @@ Select a model to see its page:
 * **Model settings**: the model's own type, whether it can be null, and its rules.
 * **Used by** lists every place the model is used. **Not used yet** means nothing refers to it.
 
+![The NewPet model page, with its properties table](images/03-model.png)
+
 Formats, limits, patterns and other rarer settings are in the **Settings** sidebar: select a property and press
 **Alt+Enter**.
 
@@ -37,6 +39,8 @@ Where a property or body refers to another model, a card shows **Refers to** wit
 
 **Model canvas** (Ctrl+2) draws your models as cards, with lines for references, lists and
 allOf/oneOf/anyOf compositions.
+
+![The model canvas showing the Petstore models and the links between them](images/03-canvas.png)
 
 * Drag cards anywhere, drag the background to pan, and use Ctrl+mouse wheel to zoom.
 * **Arrange** lays them out automatically. **Fit to window** shows them all.

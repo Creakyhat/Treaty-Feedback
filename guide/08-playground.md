@@ -15,6 +15,8 @@ server, and checks each response against your contract.
 The response shows its status, time and size, with **Body**, **Headers** and **Schema check** tabs.
 **Schema check** compares the response with what your description promises, and lists anything that doesn't match.
 
+![The Playground after sending GET /pets to the local mock: 200 OK with two pets in the body](images/08-playground.png)
+
 ## Edit the request
 
 * The method and the URL can be changed directly. URLs use `{{variables}}` from the environment, such as

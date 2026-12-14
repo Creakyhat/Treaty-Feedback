@@ -2,6 +2,8 @@
 
 Press **F1** in Treaty to see these at any time.
 
+![The Keyboard shortcuts window](images/11-shortcuts.png)
+
 ## Files
 
 | Keys | Action |

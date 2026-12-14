@@ -10,6 +10,8 @@ documentation, examples and consistency.
 * **F8** goes to the next problem and **Shift+F8** to the previous one.
 * Each page also shows how many problems it has.
 
+![The Problems panel listing three messages for the Petstore API, two with an Add 401 response quick fix](images/05-problems.png)
+
 In the **Problems** panel:
 
 * Toggle errors, warnings and messages on and off, or **Search problems**.
@@ -25,6 +27,8 @@ at most three of its own problems, so one repeated issue can't swamp the score. 
 ## Choose how strict to be
 
 In **Settings › Validation**:
+
+![Settings › Validation, with the rule set, naming convention and the list of built-in rules](images/05-validation-settings.png)
 
 * **Rule set**:
   * **Recommended**: OpenAPI compliance plus sensible best practices. A good default.

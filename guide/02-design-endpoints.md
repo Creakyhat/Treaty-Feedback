@@ -21,6 +21,8 @@ Select **Overview** (or the API's name) to edit the API as a whole:
 * **Tags**: **Add tag…** to describe each group of operations. Tags that operations use but you haven't described
   are listed underneath. Click one to add it.
 
+![The Overview page of the Petstore API, with the explorer tree on the left](images/02-overview.png)
+
 ## Add a whole resource at once
 
 The quickest way to start is **Add resource…** (in the Edit menu, on the toolbar, or by right-clicking **Paths**).
@@ -34,6 +36,8 @@ whether to include **Update (PUT)**, **Delete** and **Pagination**. Treaty adds:
   examples
 
 Everything it adds is ordinary OpenAPI you can change afterwards.
+
+![The Add a resource dialog for a Product resource, listing the operations it will add](images/02-resource.png)
 
 ## Add a path or an operation yourself
 
@@ -56,11 +60,15 @@ Select an operation to see its page:
   code to edit its description, **Header**s, **Link**s and body.
 * **More**: security, servers for this operation, callbacks and further documentation.
 
+![The POST /pets operation page, with summary, operation ID, tags, parameters and request body](images/02-operation.png)
+
 ## Settings for a row
 
 Rows show the settings you use most. For the rest (formats, limits, defaults, styles and so on) select the row
 and press **Alt+Enter**, or click its ⚙ button. The **Settings** sidebar opens on the right. Press Alt+Enter again
 to close it.
+
+![The Settings sidebar for the name property of the NewPet model](images/03-settings-sidebar.png)
 
 ## Reuse instead of repeating
 

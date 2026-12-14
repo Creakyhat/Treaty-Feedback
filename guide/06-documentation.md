@@ -10,6 +10,8 @@ each change. Choose a style at the top:
 * **Swagger UI**
 * **ReDoc**
 
+![The Docs view showing the Petstore API documentation in the Treaty style](images/06-docs.png)
+
 Set the style you want to start with in **Settings › Documentation and mocking › Default style**.
 
 ## Export

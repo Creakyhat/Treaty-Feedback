@@ -8,6 +8,8 @@ people who use it.
 * **Compare with saved version** compares your current, unsaved edits with the file on disk. Save a new document first.
 * **Compare with file…** compares with any other .yaml or .json file, such as last release's description.
 
+![Comparing Petstore 2.0 with 1.0: 7 breaking changes, 5 warnings and 4 compatible changes, with a suggested version of 2.0.0](images/09-compare.png)
+
 The comparison updates as you keep editing. Click a change to go to that place in your API.
 
 ## Reading the result

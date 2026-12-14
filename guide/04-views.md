@@ -9,6 +9,8 @@ The switch at the top of the Designer shows the same API four ways. Changes in o
 | **Split** | Ctrl+Shift+3 | See both side by side |
 | **Docs** | Ctrl+Shift+4 | See the live documentation (see [Publish documentation](06-documentation.md)) |
 
+![Split view: the POST /pets operation in the designer beside its YAML](images/04-split.png)
+
 ## Editing YAML (or JSON)
 
 The code editor marks problems as you type and folds sections.

@@ -12,6 +12,8 @@ the server only listens on `localhost`.
 While it runs, the status bar and the page header show **Running on http://localhost:4010**, and the Mock server
 icon in the left rail has a green badge. **Copy URL** puts the address on the clipboard.
 
+![The Mock server page running on localhost:4010, with a scenario for each operation and the request log](images/07-mock-server.png)
+
 The port is **4010** unless you change it: in the **Port** box on the Mock server page (while the server is stopped),
 or in **Settings › Documentation and mocking › Port**.
 

@@ -4,6 +4,8 @@
 
 Treaty opens on **Home** (Ctrl+0 brings you back). From there you can:
 
+![The Home screen, with Start actions on the left and Recent files on the right](images/01-home.png)
+
 | Choose | To |
 |---|---|
 | **Create a new API** (Ctrl+N) | Start a new description: give it a **Title** and a **Version**, and optionally a **Summary**, a **Description** and the **OpenAPI version** (3.0, 3.1 or 3.2). Contact, licence and terms of service can be added later on the Overview page |
