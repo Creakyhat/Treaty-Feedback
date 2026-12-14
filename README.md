@@ -10,6 +10,7 @@ and vote on what gets built next.
 
 | I want to… | Go to |
 |---|---|
+| 📖 **Learn how to use Treaty** | [User guide](guide/README.md) |
 | 🐞 **Report a bug** | [New issue → Bug report](https://github.com/Creakyhat/Treaty-Feedback/issues/new?template=bug_report.yml) |
 | 💡 **Suggest a feature or vote on ideas** | [Discussions → Ideas](https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/ideas) |
 | 🙋 **Ask a question** | [Discussions → Q&A](https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/q-a) |
