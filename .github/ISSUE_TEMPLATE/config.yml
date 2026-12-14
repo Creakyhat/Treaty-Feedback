@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Feature request / idea (vote & discuss)
+    url: https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/ideas
+    about: Suggest a feature or upvote existing ideas. The most-wanted ideas get built first.
+  - name: 🙋 Question / help
+    url: https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/q-a
+    about: Ask a question or get help using Treaty.
+  - name: ✉️ Private support (email)
+    url: mailto:SUPPORT_EMAIL
+    about: For purchases, or anything you'd rather not post publicly.

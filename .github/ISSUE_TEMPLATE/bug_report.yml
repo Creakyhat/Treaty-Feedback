@@ -1,0 +1,76 @@
+name: 🐞 Bug report
+description: Something in Treaty isn't working as expected
+title: "[Bug]: "
+labels: ["type:bug", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Treaty**! The more you can fill in, the quicker it can be fixed.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+      placeholder: When I rename a schema that's referenced from another file, the reference in the other file isn't updated...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open examples/split/openapi.yaml
+        2. Rename the Pet schema to Animal
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots or API description
+      description: Drag in screenshots. If the bug needs a specific API description, attach a cut-down .yaml or .json (zip it if GitHub won't accept it) with no real hostnames, keys or customer data.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in Treaty?
+      multiple: true
+      options:
+        - Designer (forms and tables)
+        - YAML / JSON editor
+        - Schema designer canvas
+        - Validation and quick fixes
+        - Documentation preview or export
+        - Mock server
+        - Playground
+        - Compare (breaking changes)
+        - Opening, saving or multi-file APIs
+        - Trial or purchase
+        - Something else
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: Treaty version
+      description: "Help → About Treaty (e.g. 0.66.0)"
+      placeholder: "0.66.0"
+    validations:
+      required: false
+  - type: input
+    id: os-version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: false
+  - type: textarea
+    id: crash-log
+    attributes:
+      label: crash.log (if Treaty closed unexpectedly)
+      description: Help → About Treaty → Open folder shows crash.log. Paste the newest entry.
+      render: text
+    validations:
+      required: false
