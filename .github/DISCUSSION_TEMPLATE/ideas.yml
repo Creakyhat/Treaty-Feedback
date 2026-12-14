@@ -1,0 +1,57 @@
+title: "[Idea]: "
+labels: ["type:feature", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an idea for **Treaty**! Please search [Ideas](https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/ideas) first. If someone has already suggested it, click **👍 upvote** and add your use case there instead. The most-wanted ideas get built first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or task, not the solution yet. What's slow, awkward or impossible today?
+      placeholder: Our API descriptions live in a GitLab repo, so every edit means cloning, opening the local copy, then switching to another tool to commit...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Treaty to do?
+      description: Describe how you picture it working. Mock-ups and screenshots are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle it today?
+      description: Any workaround or other tool you use for this now.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Treaty?
+      multiple: true
+      options:
+        - Designer (forms and tables)
+        - YAML / JSON editor
+        - Schema designer canvas
+        - Validation and quick fixes
+        - Documentation preview or export
+        - Mock server
+        - Playground
+        - Compare (breaking changes)
+        - Opening, saving or multi-file APIs
+        - Something new
+    validations:
+      required: false
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How much would this help you?
+      options:
+        - Nice to have
+        - It would save me real time
+        - It's blocking me from using Treaty for some work
+    validations:
+      required: false
