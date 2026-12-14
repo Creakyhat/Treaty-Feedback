@@ -13,7 +13,7 @@ and vote on what gets built next.
 | 🐞 **Report a bug** | [New issue → Bug report](https://github.com/Creakyhat/Treaty-Feedback/issues/new?template=bug_report.yml) |
 | 💡 **Suggest a feature or vote on ideas** | [Discussions → Ideas](https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/ideas) |
 | 🙋 **Ask a question** | [Discussions → Q&A](https://github.com/Creakyhat/Treaty-Feedback/discussions/categories/q-a) |
-| ✉️ **Purchase or anything private** | Email [SUPPORT_EMAIL](mailto:SUPPORT_EMAIL) |
+| ✉️ **Purchase or anything private** | Email [support@creakyhat.co.uk](mailto:support@creakyhat.co.uk) |
 
 ## Voting on features
 
@@ -28,7 +28,7 @@ The [`examples`](examples) folder will hold OpenAPI descriptions you can open in
 
 Anything you post here is **public**. If a bug needs an API description to reproduce it, attach a cut-down copy with
 no real hostnames, keys, tokens or customer data. For purchases or anything sensitive, email
-[SUPPORT_EMAIL](mailto:SUPPORT_EMAIL) instead.
+[support@creakyhat.co.uk](mailto:support@creakyhat.co.uk) instead.
 
 ---
 
